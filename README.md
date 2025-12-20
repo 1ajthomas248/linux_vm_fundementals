@@ -188,7 +188,7 @@ curl http://localhost
 
   - http://<PUBLIC_IP>
 
-- The custome <h1> page will be visible
+- The custome page will be visible
 
 <img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/5e3aeb0d-2697-4cf0-adf9-523ff872909f" />
 
