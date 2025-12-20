@@ -51,7 +51,7 @@ The VM was managed entirely through the terminal, reflecting real-world cloud an
 
 - Click Review + create → Create
 
-Screenshot: Resource group overview page (name + region visible)
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/2c620769-14bc-449e-bc25-9710ecc3c746" />
 
 ## Step 2 — Create SSH key (Azure-generated)
 
@@ -83,7 +83,9 @@ Screenshot: Resource group overview page (name + region visible)
 
   - Select: SSH (22)
 
-Screenshot: Basics tab (show VM name, image, size, auth type)
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/cc31746a-66e5-48ef-9f21-e11a0b5d945e" />
+
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/18650615-b6b0-4c5c-a25e-384b7917878e" />
 
 ## Step 3 — Create the VM
 
@@ -95,13 +97,13 @@ Screenshot: Basics tab (show VM name, image, size, auth type)
 
 - Wait until deployment completes → Go to resource
 
-Screenshot: Deployment success page OR VM Overview page
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/1135b47b-1069-4a4e-873a-bbab7516738a" />
 
 ## Step 6 — SSH into the VM (Windows)
 
 - Open PowerShell
 
-- Go to where your key is saved and fix permissions (Windows can be annoying here, but often works anyway):
+- Go to where your key is saved (Windows can be cumbersome with permissions. I leveraged AI for some powershell commands to get around them for the lab):
 
 - Run:
   
@@ -111,7 +113,9 @@ Screenshot: Deployment success page OR VM Overview page
 
 The public IP is found on the VM overview page. Paste it where it says <PUBLIC_IP>
 
-Screenshot: Terminal showing successful SSH login (azureuser@vm-ubuntu-web01:~$)
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/0cc1caf8-6094-4ca5-a143-d504df82ef44" />
+
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/6cc21f42-17c8-4730-93b0-3f7078c18f5d" />
 
 ## Step 4 — Update packages + install nginx
 
@@ -129,7 +133,7 @@ systemctl status nginx --no-pager
 
 With this you should see active (running)
 
-Screenshot: systemctl status nginx output showing active/running
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/a7d6d252-102f-4aa8-a454-1dc0a7fed026" />
 
 ## Step 5 — Create a simple custom web page
 
@@ -143,8 +147,6 @@ echo "<h1>Azure Linux VM Web Server - vm-ubuntu-web01</h1><p>Deployed on $(hostn
 curl -I http://localhost
 curl http://localhost
 ```
-
-Screenshot: curl output showing your custom HTML (or headers)
 
 ## Step 6 — Open HTTP (port 80) in the NSG
 
@@ -174,7 +176,9 @@ Screenshot: curl output showing your custom HTML (or headers)
 
 - Save.
 
-Screenshot: NSG inbound rules list showing SSH 22 and HTTP 80 allowed
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/b7967d01-60c4-4cc8-b1c0-2c4de0c39bda" />
+
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/e27552fc-aeeb-4fde-bc8e-e74163451ec1" />
 
 ## Step 7 — Verify in your browser
 
@@ -186,7 +190,7 @@ Screenshot: NSG inbound rules list showing SSH 22 and HTTP 80 allowed
 
 - The custome <h1> page will be visible
 
-Screenshot: Browser showing your page + URL bar with public IP
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/5e3aeb0d-2697-4cf0-adf9-523ff872909f" />
 
 ## Step 8 — Cleanup
 
@@ -200,7 +204,7 @@ Now that the lab is complete:
 
 Done to make sure no additional costs occur post lab
 
-Screenshot (optional): Resource group delete confirmation screen
+<img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/21058699-3c5b-42af-8172-69062892cf16" />
 
 ---
 
