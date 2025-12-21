@@ -99,7 +99,7 @@ The VM was managed entirely through the terminal, reflecting real-world cloud an
 
 <img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/1135b47b-1069-4a4e-873a-bbab7516738a" />
 
-## Step 6 — SSH into the VM (Windows)
+## Step 4 — SSH into the VM (Windows)
 
 - Open PowerShell
 
@@ -117,7 +117,7 @@ The public IP is found on the VM overview page. Paste it where it says <PUBLIC_I
 
 <img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/6cc21f42-17c8-4730-93b0-3f7078c18f5d" />
 
-## Step 4 — Update packages + install nginx
+## Step 5 — Update packages + install nginx
 
 Once SSH’d in:
 ```powershell
@@ -135,7 +135,7 @@ With this you should see active (running)
 
 <img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/a7d6d252-102f-4aa8-a454-1dc0a7fed026" />
 
-## Step 5 — Create a simple custom web page
+## Step 6 — Create a simple custom web page
 
 - Replace the default nginx page:
 ```powershell
@@ -148,7 +148,7 @@ curl -I http://localhost
 curl http://localhost
 ```
 
-## Step 6 — Open HTTP (port 80) in the NSG
+## Step 7 — Open HTTP (port 80) in the NSG
 
 - VM page → Networking (or go to the attached NSG)
 
@@ -180,7 +180,7 @@ curl http://localhost
 
 <img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/e27552fc-aeeb-4fde-bc8e-e74163451ec1" />
 
-## Step 7 — Verify in your browser
+## Step 8 — Verify in your browser
 
 - Copy the VM Public IP
 
@@ -192,7 +192,7 @@ curl http://localhost
 
 <img width="512" height="288" alt="image" src="https://github.com/user-attachments/assets/5e3aeb0d-2697-4cf0-adf9-523ff872909f" />
 
-## Step 8 — Cleanup
+## Step 9 — Cleanup
 
 Now that the lab is complete:
 
